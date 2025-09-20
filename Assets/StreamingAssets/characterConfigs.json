@@ -1,0 +1,80 @@
+{
+    "characterConfigs": [
+        {
+            "characterName": "Lillian",
+            "levelDialogue": [
+                {
+                    "level": 1,
+                    "defaultSetID": 103,
+                    "eventTriggers": [
+                        {
+                            "eventName": "LookAtBody",
+                            "targetSetID": 104,
+                            "triggerOnce": true
+                        },
+                        {
+                            "eventName": "LookAtWine",
+                            "targetSetID": 104,
+                            "triggerOnce": true
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "characterName": "Charlie",
+            "levelDialogue": [
+                {
+                    "level": 1,
+                    "defaultSetID": 110,
+                    "eventTriggers": []
+                },
+                {
+                    "level": 2,
+                    "defaultSetID": 201,
+                    "eventTriggers": []
+                }
+            ]
+        },
+        {
+            "characterName": "Elizabeth",
+            "levelDialogue": [
+                {
+                    "level": 1,
+                    "defaultSetID": 101,
+                    "eventTriggers": []
+                }
+            ]
+        },
+        {
+            "characterName": "Inspector",
+            "levelDialogue": [
+                {
+                    "level": 1,
+                    "defaultSetID": 102,
+                    "eventTriggers": []
+                }
+            ]
+        },
+        {
+            "characterName": "Reverend",
+            "levelDialogue": [
+                {
+                    "level": 4,
+                    "defaultSetID": 401,
+                    "eventTriggers": []
+                }
+            ]
+        },
+        {
+            "characterName": "Mr. White",
+            "levelDialogue": [
+                {
+                    "level": 3,
+                    "defaultSetID": 301,
+                    "eventTriggers": []
+                }
+            ]
+        }
+    ]
+}

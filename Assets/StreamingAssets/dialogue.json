@@ -1,0 +1,808 @@
+{
+    "dialogueSets": [
+        {
+            "setID": -1,
+            "levelIndex": -1,
+            "lines": [
+                {
+                    "character": "Player",
+                    "line": "Not right now,"
+                }
+            ],
+            "choices": [],
+            "requiredConditions": []
+        },
+        {
+            "setID": 101,
+            "levelIndex": 1,
+            "lines": [
+                {
+                    "character": "Elizabeth",
+                    "line": "Welcome, Detective. We’ve been expecting you."
+                },
+                {
+                    "character": "Elizabeth",
+                    "line": "This is the master key. It opens every room in the hotel."
+                },
+                {
+                    "character": "Player",
+                    "line": "Efficient. Saves me the trouble of begging for entry."
+                },
+                {
+                    "character": "Elizabeth",
+                    "line": "Your room is number 304. Second floor, down the right hallway. It’s prepared for your stay."
+                },
+                {
+                    "character": "Player",
+                    "line": "Thank you ma'am. I'll get to the bottom of this."
+                },
+                {
+                    "character": "Elizabeth",
+                    "line": "Please, do what must be done."
+                },
+                {
+                    "character": "Elizabeth",
+                    "line": "The sooner you find who’s responsible, the sooner we can all breathe again."
+                },
+                {
+                    "character": "Player",
+                    "line": "Understood. I'll go set up in my room and get to work."
+                }
+            ],
+            "choices": [],
+            "requiredConditions": []
+        },
+        {
+            "setID": 102,
+            "levelIndex": 1,
+            "lines": [
+                {
+                    "character": "Inspector",
+                    "line": "Detective. You’ve arrived, good. Listen carefully."
+                },
+                {
+                    "character": "Inspector",
+                    "line": "You should find your case file in your room. Use it to view the details of any clues you find."
+                },
+                {
+                    "character": "Inspector",
+                    "line": "Look closely. Clues may be hidden anywhere in the hotel."
+                },
+                {
+                    "character": "Inspector",
+                    "line": "Use your magnifying glass. It will help you find hidden clues."
+                },
+                {
+                    "character": "Inspector",
+                    "line": "And when you’re ready to act on what you’ve gathered, open your journal."
+                },
+                {
+                    "character": "Inspector",
+                    "line": "That’s where you’ll put the pieces together and move this case forward."
+                },
+                {
+                    "character": "Player",
+                    "line": "Understood, sir. I'll call back if I need anything."
+                }
+            ],
+            "choices": [],
+            "requiredConditions": []
+        },
+        {
+            "setID": 103,
+            "levelIndex": 1,
+            "lines": [
+                {
+                    "character": "Lillian",
+                    "line": "I loved him. More than anything in this world."
+                },
+                {
+                    "character": "Lillian",
+                    "line": "Please... whoever did this to Theodore, bring them to justice."
+                },
+                {
+                    "character": "Player",
+                    "line": "That’s why I’m here. I’ll uncover the truth."
+                },
+                {
+                    "character": "Lillian",
+                    "line": "I need to know the killer won’t walk free. Promise me that."
+                },
+                {
+                    "character": "Player",
+                    "line": "You have my word. This is no game. I’ll find who’s responsible."
+                },
+                {
+                    "character": "Lillian",
+                    "line": "Then... I’ll let you do your work."
+                }
+            ],
+            "choices": [],
+            "requiredConditions": []
+        },
+        {
+            "setID": 104,
+            "levelIndex": 1,
+            "lines": [
+                {
+                    "character": "Player",
+                    "line": "I’ve examined the room. I have a few questions."
+                },
+                {
+                    "character": "Lillian",
+                    "line": "Ask what you need, Detective. I’ll tell you what I can."
+                }
+            ],
+            "choices": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                -1
+            ],
+            "requiredConditions": []
+        },
+        {
+            "setID": 105,
+            "levelIndex": 1,
+            "lines": [
+                {
+                    "character": "Lillian",
+                    "line": "Theodore… he was my partner. We weren’t married, but he was everything to me."
+                },
+                {
+                    "character": "Lillian",
+                    "line": "He even treated my son like his own."
+                },
+                {
+                    "character": "Lillian",
+                    "line": "His real father left the moment he heard I was pregnant. Theodore… he stepped in, without hesitation."
+                },
+                {
+                    "character": "Player",
+                    "line": "So you and your boy were staying here with him?"
+                },
+                {
+                    "character": "Lillian",
+                    "line": "Yes. We were sharing this room. All of us."
+                }
+            ],
+            "choices": [],
+            "requiredConditions": []
+        },
+        {
+            "setID": 106,
+            "levelIndex": 1,
+            "lines": [
+                {
+                    "character": "Lillian",
+                    "line": "How do you think? He’s gone, Detective. Every corner of this place reminds me of him."
+                },
+                {
+                    "character": "Lillian",
+                    "line": "But I have to stay strong. For my son."
+                }
+            ],
+            "choices": [],
+            "requiredConditions": []
+        },
+        {
+            "setID": 107,
+            "levelIndex": 1,
+            "lines": [
+                {
+                    "character": "Lillian",
+                    "line": "The rooftop pool. That’s where I was when it happened."
+                },
+                {
+                    "character": "Player",
+                    "line": "Alone?"
+                },
+                {
+                    "character": "Lillian",
+                    "line": "Yes. I… just needed space. To think. The water calms me."
+                },
+                {
+                    "character": "Lillian",
+                    "line": "By the time I came back down… everything was already over."
+                }
+            ],
+            "choices": [],
+            "requiredConditions": []
+        },
+        {
+            "setID": 108,
+            "levelIndex": 1,
+            "lines": [
+                {
+                    "character": "Lillian",
+                    "line": "He enjoyed a glass of wine now and then. Said it helped him think. But he never finished a drink if he was tired."
+                },
+                {
+                    "character": "Player",
+                    "line": "So it wasn’t unusual for him to leave one half full?"
+                },
+                {
+                    "character": "Lillian",
+                    "line": "No. Not unusual at all."
+                }
+            ],
+            "choices": [],
+            "requiredConditions": []
+        },
+        {
+            "setID": 109,
+            "levelIndex": 1,
+            "lines": [
+                {
+                    "character": "Lillian",
+                    "line": "Theodore was clever, but not a fighter. If something happened… he wouldn’t have resisted."
+                },
+                {
+                    "character": "Lillian",
+                    "line": "He would’ve tried to talk his way out."
+                },
+                {
+                    "character": "Lillian",
+                    "line": "Maybe that’s what killed him. Words can only protect you for so long."
+                }
+            ],
+            "choices": [],
+            "requiredConditions": []
+        },
+        {
+            "setID": 110,
+            "levelIndex": 1,
+            "lines": [
+                {
+                    "character": "Charlie",
+                    "line": "Howdy Mister, what brings you to this part of town?"
+                },
+                {
+                    "character": "Player",
+                    "line": "Howdy little man, what name might you go by?"
+                },
+                {
+                    "character": "Charlie",
+                    "line": "The kind folk around these parts call me Charlie."
+                },
+                {
+                    "character": "Player",
+                    "line": "Well Charlie, I reckon I’m here on some business."
+                },
+                {
+                    "character": "Charlie",
+                    "line": "And what business might that be, Mister?"
+                },
+                {
+                    "character": "Player",
+                    "line": "You see Charlie, I am investigating a murder. May I ask you some questions?"
+                },
+                {
+                    "character": "Charlie",
+                    "line": "Oi oi oi oi, are you accusing me of something?"
+                },
+                {
+                    "character": "Player",
+                    "line": "No Charlie, I just want to uncover the truth."
+                },
+                {
+                    "character": "Charlie",
+                    "line": "Alright Mister, I'll answer your questions!"
+                }
+            ],
+            "choices": [
+                6,
+                7,
+                8,
+                9,
+                -1
+            ],
+            "requiredConditions": []
+        },
+        {
+            "setID": 111,
+            "levelIndex": 1,
+            "lines": [
+                {
+                    "character": "Charlie",
+                    "line": "I saw him last night, Mister. He was carrying a glass of wine when he entered the room."
+                }
+            ],
+            "choices": [],
+            "requiredConditions": []
+        },
+        {
+            "setID": 112,
+            "levelIndex": 1,
+            "lines": [
+                {
+                    "character": "Charlie",
+                    "line": "I was standing at the end of the hall, near the stairs. I didn’t want anyone to notice me."
+                }
+            ],
+            "choices": [],
+            "requiredConditions": []
+        },
+        {
+            "setID": 113,
+            "levelIndex": 1,
+            "lines": [
+                {
+                    "character": "Charlie",
+                    "line": "Uh… there were a bunch of grown-ups by the bar, Mister. Theodore was the first one to leave… he walked away by himself."
+                }
+            ],
+            "choices": [],
+            "requiredConditions": []
+        },
+        {
+            "setID": 114,
+            "levelIndex": 1,
+            "lines": [
+                {
+                    "character": "Charlie",
+                    "line": "Oi oi oi… Mister, why are you asking about my mum? Y-yes… I’m her boy, but… I just want her to be safe… and Theodore too."
+                }
+            ],
+            "choices": [],
+            "requiredConditions": []
+        },
+        {
+            "setID": 201,
+            "levelIndex": 2,
+            "lines": [
+                {
+                    "character": "Player",
+                    "line": "Charlie, can I have a word? I’ve found some more clues, and I need your help."
+                },
+                {
+                    "character": "Charlie",
+                    "line": "Oi… do I really have to, Mister? I don’t want to get in trouble or anything."
+                },
+                {
+                    "character": "Player",
+                    "line": "I understand, but I need your answers. It’s important."
+                },
+                {
+                    "character": "Charlie",
+                    "line": "Uh… alright, Mister. I’ll answer… but I’m only saying what I saw."
+                }
+            ],
+            "choices": [
+                10,
+                11,
+                12,
+                13,
+                -1
+            ],
+            "requiredConditions": []
+        },
+        {
+            "setID": 202,
+            "levelIndex": 2,
+            "lines": [
+                {
+                    "character": "Charlie",
+                    "line": "What is a monogram, Mister?"
+                },
+                {
+                    "character": "Player",
+                    "line": "You see Charlie, a monogram is made by overlapping certain letters."
+                },
+                {
+                    "character": "Player",
+                    "line": "Usually people use them to brand things as theirs, a way to mark it."
+                },
+                {
+                    "character": "Charlie",
+                    "line": "I see Mister, well I reckon I have seen that monogram before."
+                },
+                {
+                    "character": "Player",
+                    "line": "Do you know who it belongs to?"
+                },
+                {
+                    "character": "Charlie",
+                    "line": "Yes Mister, I reckon it belongs to my mum."
+                },
+                {
+                    "character": "Charlie",
+                    "line": "She uses it to mark her things."
+                }
+            ],
+            "choices": [],
+            "requiredConditions": []
+        },
+        {
+            "setID": 203,
+            "levelIndex": 2,
+            "lines": [
+                {
+                    "character": "Charlie",
+                    "line": "Yes Mister, I was."
+                },
+                {
+                    "character": "Player",
+                    "line": "Did you notice anything out of the ordinary?"
+                },
+                {
+                    "character": "Charlie",
+                    "line": "I reckon my mum was acting a bit strange."
+                },
+                {
+                    "character": "Player",
+                    "line": "In which way, Charlie?"
+                },
+                {
+                    "character": "Charlie",
+                    "line": "You see Mister, she was yelling an awful lot."
+                },
+                {
+                    "character": "Charlie",
+                    "line": "She was yelling at that nice reception lady."
+                }
+            ],
+            "choices": [],
+            "requiredConditions": []
+        },
+        {
+            "setID": 204,
+            "levelIndex": 2,
+            "lines": [
+                {
+                    "character": "Charlie",
+                    "line": "I reckon so, she's always been kind to folks."
+                },
+                {
+                    "character": "Player",
+                    "line": "And what about Theodore?"
+                },
+                {
+                    "character": "Charlie",
+                    "line": "Well, he was a bit of a loner, but folks didn't dislike him."
+                }
+            ],
+            "choices": [],
+            "requiredConditions": []
+        },
+        {
+            "setID": 205,
+            "levelIndex": 2,
+            "lines": [
+                {
+                    "character": "Charlie",
+                    "line": "Now that you mention it, Mr. White was hanging around the lobby earlier."
+                },
+                {
+                    "character": "Player",
+                    "line": "The bartender?"
+                },
+                {
+                    "character": "Charlie",
+                    "line": "That's the one, Mister."
+                },
+                {
+                    "character": "Player",
+                    "line": "And why is that suspicious, Charlie?"
+                },
+                {
+                    "character": "Charlie",
+                    "line": "He should be bartending, don't you think Mister?"
+                }
+            ],
+            "choices": [],
+            "requiredConditions": []
+        },
+        {
+            "setID": 301,
+            "levelIndex": 3,
+            "lines": [
+                {
+                    "character": "Player",
+                    "line": "Afternoon, Mr. White. How's business"
+                },
+                {
+                    "character": "Mr. White",
+                    "line": "Business is swell. You know what I always say."
+                },
+                {
+                    "character": "Mr. White",
+                    "line": "'in vīnō vēritās, in aquā sānitās'"
+                },
+                {
+                    "character": "Player",
+                    "line": "So you won't mind if I ask you a few questions?"
+                },
+                {
+                    "character": "Mr. White",
+                    "line": "Not at all. Have a drink!"
+                }
+            ],
+            "choices": [
+                14,
+                15,
+                16,
+                17,
+                -1
+            ],
+            "requiredConditions": []
+        },
+        {
+            "setID": 302,
+            "levelIndex": 3,
+            "lines": [
+                {
+                    "character": "Mr. White",
+                    "line": "Just tidying up a few things, you know how it is."
+                },
+                {
+                    "character": "Player",
+                    "line": "Anything out of place?"
+                },
+                {
+                    "character": "Mr. White",
+                    "line": "Nothing I couldn't handle."
+                }
+            ],
+            "choices": [],
+            "requiredConditions": []
+        },
+        {
+            "setID": 303,
+            "levelIndex": 3,
+            "lines": [
+                {
+                    "character": "Mr. White",
+                    "line": "Hmmm. They seem like good friends to me."
+                },
+                {
+                    "character": "Player",
+                    "line": "Charlie saw them arguing, perhaps Elizabeth has shared with you?"
+                },
+                {
+                    "character": "Mr. White",
+                    "line": "I often say: 'a drunk man's words are a sober man's thoughts'."
+                },
+                {
+                    "character": "Mr. White",
+                    "line": "But, Elizabeth is a woman of many secrets."
+                }
+            ],
+            "choices": [],
+            "requiredConditions": []
+        },
+        {
+            "setID": 304,
+            "levelIndex": 3,
+            "lines": [
+                {
+                    "character": "Mr. White",
+                    "line": "I have my principles, but in this line of work, you learn to be flexible."
+                },
+                {
+                    "character": "Player",
+                    "line": "I see, Mr. White."
+                },
+                {
+                    "character": "Player",
+                    "line": "And have you had to cross some of those lines in the past?"
+                },
+                {
+                    "character": "Mr. White",
+                    "line": "I won't admit to anything that might land me behind bars."
+                },
+                {
+                    "character": "Player",
+                    "line": "I'm just testing the waters. And, I need this case solved"
+                },
+                {
+                    "character": "Mr. White",
+                    "line": "Let's just say, that I have my price."
+                },
+                {
+                    "character": "Mr. White",
+                    "line": "People come to me with all sorts of requests."
+                },
+                {
+                    "character": "Mr. White",
+                    "line": "Someone even once asked me if I would put laudanum in their drink!"
+                },
+                {
+                    "character": "Player",
+                    "line": "And you obliged?"
+                },
+                {
+                    "character": "Mr. White",
+                    "line": "Have a drink."
+                }
+            ],
+            "choices": [],
+            "requiredConditions": []
+        },
+        {
+            "setID": 305,
+            "levelIndex": 3,
+            "lines": [
+                {
+                    "character": "Mr. White",
+                    "line": "She was here earlier, but I haven't seen her in a while."
+                },
+                {
+                    "character": "Player",
+                    "line": "Did she say where she was going?"
+                },
+                {
+                    "character": "Mr. White",
+                    "line": "She had a drink, or three. Then made her way up to the rooms. I haven't seen her since."
+                }
+            ],
+            "choices": [],
+            "requiredConditions": []
+        },
+        {
+            "setID": 401,
+            "levelIndex": 4,
+            "lines": [
+                {
+                    "character": "Player",
+                    "line": "Good afternoon, Reverend."
+                },
+                {
+                    "character": "Reverend",
+                    "line": "Good afternoon, my child. I trust your investigation is going well?"
+                },
+                {
+                    "character": "Player",
+                    "line": "Some pieces are falling into place."
+                },
+                {
+                    "character": "Reverend",
+                    "line": "May God guide you."
+                },
+                {
+                    "character": "Reverend",
+                    "line": "I hope you don't mind, Charlie has just joined me."
+                },
+                {
+                    "character": "Reverend",
+                    "line": "If you would prefer, I can ask him to come back later?"
+                },
+                {
+                    "character": "Player",
+                    "line": "That's no bother, he was quite helpful earlier."
+                }
+            ],
+            "choices": [
+                18,
+                19,
+                20,
+                21,
+                -1
+            ],
+            "requiredConditions": []
+        },
+        {
+            "setID": 402,
+            "levelIndex": 4,
+            "lines": [
+                {
+                    "character": "Reverend",
+                    "line": "I went to visit the bar, planning sermons are no easy feat."
+                },
+                {
+                    "character": "Player",
+                    "line": "Did anything seem out of place?"
+                },
+                {
+                    "character": "Reverend",
+                    "line": "I would not say more than usual. Humans are full of sin, and all humans are capable of evil"
+                },
+                {
+                    "character": "Player",
+                    "line": "Why do you believe that, Reverend?"
+                },
+                {
+                    "character": "Reverend",
+                    "line": "Because I have seen it in my own flock. The capacity for darkness lies within us all."
+                },
+                {
+                    "character": "Reverend",
+                    "line": "It is a burden I carry, but one I must bear."
+                },
+                {
+                    "character": "Reverend",
+                    "line": "The adultery I have witnessed haunts me still."
+                },
+                {
+                    "character": "Player",
+                    "line": "Who have you witnessed this between?"
+                },
+                {
+                    "character": "Reverend",
+                    "line": "I am not certain, my child. But my sermon on Sunday should shed some light."
+                }
+            ],
+            "choices": [],
+            "requiredConditions": []
+        },
+        {
+            "setID": 403,
+            "levelIndex": 4,
+            "lines": [
+                {
+                    "character": "Reverend",
+                    "line": "I know them both well. They are dear to me. They attend my sermons regularly."
+                },
+                {
+                    "character": "Player",
+                    "line": "Have you noticed any changes in their behavior?"
+                },
+                {
+                    "character": "Reverend",
+                    "line": "I have not, but I will pay closer attention. If evil is within them, I will ensure it is brought to light."
+                }
+            ],
+            "choices": []
+        },
+        {
+            "setID": 404,
+            "levelIndex": 4,
+            "lines": [
+                {
+                    "character": "Reverend",
+                    "line": "I do not, my child. I rely on prayer and faith to guide me."
+                },
+                {
+                    "character": "Reverend",
+                    "line": "But, sometimes I cannot sleep, due to the evil I need to rid in my flock."
+                },
+                {
+                    "character": "Reverend",
+                    "line": "I keep a small bottle of Laudanum for those nights when the darkness is too much to bear."
+                }
+            ],
+            "choices": []
+        },
+        {
+            "setID": 405,
+            "levelIndex": 4,
+            "lines": [
+                {
+                    "character": "Reverend",
+                    "line": "I know them all by name and face. Each one has their own struggles and sins."
+                },
+                {
+                    "character": "Player",
+                    "line": "Have you ever had to confront someone about their sins?"
+                },
+                {
+                    "character": "Reverend",
+                    "line": "Yes, it is never easy, but it is my duty to guide them back to the light."
+                },
+                {
+                    "character": "Reverend",
+                    "line": "Just yesterday I confronted Charlie here about his smoking problem."
+                },
+                {
+                    "character": "Reverend",
+                    "line": "No child of thirteen should be smoking."
+                },
+                {
+                    "character": "Player",
+                    "line": "Charlie, does your mother know about this?"
+                },
+                {
+                    "character": "Charlie",
+                    "line": "Now hold your horses, Mister. She would tan my hide if she knew."
+                },
+                {
+                    "character": "Charlie",
+                    "line": "That's why I borrow them matches from the bar, so she don't find out."
+                }
+            ],
+            "choices": []
+        }
+    ]
+}

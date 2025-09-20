@@ -1,0 +1,226 @@
+{
+    "choices": [
+        {
+            "choiceID": -1,
+            "choiceText": "End Dialogue",
+            "nextSetID": 0,
+            "returnToSetID": 0,
+            "requiredConditions": [],
+            "attachedConditions": [],
+            "allowReasking": true
+        },
+        {
+            "choiceID": 1,
+            "choiceText": "Tell me about Theodore.",
+            "nextSetID": 105,
+            "returnToSetID": 104,
+            "requiredConditions": [],
+            "attachedConditions": [
+                1
+            ],
+            "allowReasking": true
+        },
+        {
+            "choiceID": 2,
+            "choiceText": "How are you holding up?",
+            "nextSetID": 106,
+            "returnToSetID": 104,
+            "requiredConditions": [],
+            "attachedConditions": [
+                2
+            ],
+            "allowReasking": true
+        },
+        {
+            "choiceID": 3,
+            "choiceText": "Where were you when it happened?",
+            "nextSetID": 107,
+            "returnToSetID": 104,
+            "requiredConditions": [],
+            "attachedConditions": [
+                3
+            ],
+            "allowReasking": true
+        },
+        {
+            "choiceID": 4,
+            "choiceText": "Did Theodore drink often?",
+            "nextSetID": 108,
+            "returnToSetID": 104,
+            "requiredConditions": [
+                "LookAtWine"
+            ],
+            "attachedConditions": [
+                4
+            ],
+            "allowReasking": true
+        },
+        {
+            "choiceID": 5,
+            "choiceText": "The body showed no struggle. Does that surprise you?",
+            "nextSetID": 109,
+            "returnToSetID": 104,
+            "requiredConditions": [
+                "LookAtBody"
+            ],
+            "attachedConditions": [
+                5
+            ],
+            "allowReasking": true
+        },
+        {
+            "choiceID": 6,
+            "returnToSetID": 110,
+            "choiceText": "Can you tell me when you saw Theodore go into his room?",
+            "nextSetID": 111,
+            "requiredConditions": [],
+            "attachedConditions": [],
+            "allowReasking": true
+        },
+        {
+            "choiceID": 7,
+            "returnToSetID": 110,
+            "choiceText": "Where were you when you saw him?",
+            "nextSetID": 112,
+            "requiredConditions": [],
+            "attachedConditions": [],
+            "allowReasking": true
+        },
+        {
+            "choiceID": 8,
+            "returnToSetID": 110,
+            "choiceText": "Who was the last person you saw with Theodore before he went to his room?",
+            "nextSetID": 113,
+            "requiredConditions": [],
+            "attachedConditions": [],
+            "allowReasking": true
+        },
+        {
+            "choiceID": 9,
+            "returnToSetID": 110,
+            "choiceText": "The lady standing outside room 303, Lillian, she's your mum, right?",
+            "nextSetID": 114,
+            "requiredConditions": [],
+            "attachedConditions": [],
+            "allowReasking": true
+        },
+        {
+            "choiceID": 10,
+            "choiceText": "Do you recognise the monogram on this towel, Charlie?",
+            "nextSetID": 202,
+            "returnToSetID": 201,
+            "requiredConditions": [
+                "PickUpTowel"
+            ],
+            "attachedConditions": [],
+            "allowReasking": true
+        },
+        {
+            "choiceID": 11,
+            "choiceText": "Were you near the pool yesterday?",
+            "nextSetID": 203,
+            "returnToSetID": 201,
+            "requiredConditions": [
+                "PickUpLowerLetter"
+            ],
+            "attachedConditions": [],
+            "allowReasking": true
+        },
+        {
+            "choiceID": 12,
+            "choiceText": "Is your mother well liked in this community?",
+            "nextSetID": 204,
+            "returnToSetID": 201,
+            "requiredConditions": [],
+            "attachedConditions": [],
+            "allowReasking": true
+        },
+        {
+            "choiceID": 13,
+            "choiceText": "Did you notice anything strange earlier today?",
+            "nextSetID": 205,
+            "returnToSetID": 201,
+            "requiredConditions": [],
+            "attachedConditions": [],
+            "allowReasking": true
+        },
+        {
+            "choiceID": 14,
+            "choiceText": "What were you doing in the lobby earlier?",
+            "nextSetID": 302,
+            "returnToSetID": 301,
+            "requiredConditions": [],
+            "attachedConditions": [],
+            "allowReasking": true
+        },
+        {
+            "choiceID": 15,
+            "choiceText": "Do you know why Lilian and Elizabeth had an argument?",
+            "nextSetID": 303,
+            "returnToSetID": 301,
+            "requiredConditions": [],
+            "attachedConditions": [],
+            "allowReasking": true
+        },
+        {
+            "choiceID": 16,
+            "choiceText": "Are there any lines you are willing to cross?",
+            "nextSetID": 304,
+            "returnToSetID": 301,
+            "requiredConditions": [
+                "PickUpLaudanum"
+            ],
+            "attachedConditions": [],
+            "allowReasking": true
+        },
+        {
+            "choiceID": 17,
+            "choiceText": "Do you know where Elizabeth was earlier today?",
+            "nextSetID": 305,
+            "returnToSetID": 301,
+            "requiredConditions": [],
+            "attachedConditions": [],
+            "allowReasking": true
+        },
+        {
+            "choiceID": 18,
+            "choiceText": "Where were you earlier today?",
+            "nextSetID": 402,
+            "returnToSetID": 401,
+            "requiredConditions": [
+                "PickUpNotes"
+            ],
+            "attachedConditions": [],
+            "allowReasking": true
+        },
+        {
+            "choiceID": 19,
+            "choiceText": "How well do you know Lillian and Elizabeth?",
+            "nextSetID": 403,
+            "returnToSetID": 401,
+            "requiredConditions": [],
+            "attachedConditions": [],
+            "allowReasking": true
+        },
+        {
+            "choiceID": 20,
+            "choiceText": "Do you take any medication",
+            "nextSetID": 404,
+            "returnToSetID": 401,
+            "requiredConditions": [
+                "PickUpPrescription"
+            ],
+            "attachedConditions": [],
+            "allowReasking": true
+        },
+        {
+            "choiceID": 21,
+            "returnToSetID": 401,
+            "choiceText": "How well do you know the people of this town?",
+            "nextSetID": 405,
+            "requiredConditions": [],
+            "attachedConditions": [],
+            "allowReasking": true
+        }
+    ]
+}

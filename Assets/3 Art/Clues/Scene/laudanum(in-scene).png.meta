@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: cd7eb8428726e45419770424e8c9481c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4411757533844784889
+    second: laudanum(in-scene)_0
+  - first:
+      213: 4434712858397680370
+    second: laudanum(in-scene)_1
+  - first:
+      213: -3324533454385401231
+    second: laudanum(in-scene)_2
+  - first:
+      213: 5338910389832715861
+    second: laudanum(in-scene)_3
+  - first:
+      213: -3187328571204167172
+    second: laudanum(in-scene)_4
+  - first:
+      213: -4387782604751680197
+    second: laudanum(in-scene)_5
+  - first:
+      213: 3750656840378864755
+    second: laudanum(in-scene)_6
+  - first:
+      213: -3210327350712924602
+    second: laudanum(in-scene)_7
+  - first:
+      213: 776097182798794354
+    second: laudanum(in-scene)_8
+  - first:
+      213: -795165953897220024
+    second: laudanum(in-scene)_9
+  - first:
+      213: 1743951632534308144
+    second: laudanum(in-scene)_10
+  - first:
+      213: 5666541288329790123
+    second: laudanum(in-scene)_11
+  - first:
+      213: 3760810513076074586
+    second: laudanum(in-scene)_12
+  - first:
+      213: 7156651818654993991
+    second: laudanum(in-scene)_13
+  - first:
+      213: -7546388863946866585
+    second: laudanum(in-scene)_14
+  - first:
+      213: 768585609516086669
+    second: laudanum(in-scene)_15
+  - first:
+      213: 8336647953133739245
+    second: laudanum(in-scene)_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: laudanum(in-scene)_0
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 622
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7093700c5e946c2c0800000000000000
+      internalID: -4411757533844784889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laudanum(in-scene)_1
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 622
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2a6ad39d34b8d30800000000000000
+      internalID: 4434712858397680370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laudanum(in-scene)_2
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 503
+        width: 310
+        height: 720
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172b477ff62ecd1d0800000000000000
+      internalID: -3324533454385401231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laudanum(in-scene)_3
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 622
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e0f9976be971a40800000000000000
+      internalID: 5338910389832715861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laudanum(in-scene)_4
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 397
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf91cea3d8554c3d0800000000000000
+      internalID: -3187328571204167172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laudanum(in-scene)_5
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 397
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3d432ce7f67b13c0800000000000000
+      internalID: -4387782604751680197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laudanum(in-scene)_6
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 397
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374db2546820d0430800000000000000
+      internalID: 3750656840378864755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laudanum(in-scene)_7
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 397
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64609089840a273d0800000000000000
+      internalID: -3210327350712924602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laudanum(in-scene)_8
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 397
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e47eb964045ca00800000000000000
+      internalID: 776097182798794354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laudanum(in-scene)_9
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 397
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848b87427c007f4f0800000000000000
+      internalID: -795165953897220024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laudanum(in-scene)_10
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 397
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0358baa15c2c33810800000000000000
+      internalID: 1743951632534308144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laudanum(in-scene)_11
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 397
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba24bf3774993ae40800000000000000
+      internalID: 5666541288329790123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laudanum(in-scene)_12
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 397
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a58347b6c35113430800000000000000
+      internalID: 3760810513076074586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laudanum(in-scene)_13
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 397
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e851859e8815360800000000000000
+      internalID: 7156651818654993991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laudanum(in-scene)_14
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 397
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 760cb7b8f47d54790800000000000000
+      internalID: -7546388863946866585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laudanum(in-scene)_15
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 397
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85feaa2a809aaa00800000000000000
+      internalID: 768585609516086669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laudanum(in-scene)_16
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 397
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec1608d429b1b370800000000000000
+      internalID: 8336647953133739245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      laudanum(in-scene)_0: -4411757533844784889
+      laudanum(in-scene)_1: 4434712858397680370
+      laudanum(in-scene)_10: 1743951632534308144
+      laudanum(in-scene)_11: 5666541288329790123
+      laudanum(in-scene)_12: 3760810513076074586
+      laudanum(in-scene)_13: 7156651818654993991
+      laudanum(in-scene)_14: -7546388863946866585
+      laudanum(in-scene)_15: 768585609516086669
+      laudanum(in-scene)_16: 8336647953133739245
+      laudanum(in-scene)_2: -3324533454385401231
+      laudanum(in-scene)_3: 5338910389832715861
+      laudanum(in-scene)_4: -3187328571204167172
+      laudanum(in-scene)_5: -4387782604751680197
+      laudanum(in-scene)_6: 3750656840378864755
+      laudanum(in-scene)_7: -3210327350712924602
+      laudanum(in-scene)_8: 776097182798794354
+      laudanum(in-scene)_9: -795165953897220024
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
